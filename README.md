@@ -4,15 +4,16 @@ San Jose, CA \| +1 (650) 450-0933 \| [sergii.tsymbaliuk@gmail.com](mailto:sergii
 
 ## Summary
 
-Senior software engineer specializing in large-scale distributed systems, cloud infrastructure, and data platforms — with high-impact delivery at LinkedIn, AWS, Roku, Apple, and Google. Built petabyte-scale HDFS storage systems at LinkedIn, improved IAM reliability for billions of AWS customers, and drove ~15% engagement growth at Roku through ML personalization — now advancing infrastructure automation and operational intelligence with AI-native tooling.
+Senior software engineer specializing in backend services, API development, large-scale distributed systems, cloud infrastructure, and data platforms. Delivered storage management services at LinkedIn, identity infrastructure at AWS, and search and recommendation services at Roku. Built media platform services at Apple and backend and developer tools at Google through EPAM. Owns service design, implementation, and production launch, with experience in REST and gRPC APIs, performance optimization, data pipelines, and AI-assisted operational tooling.
 
 ## Skills
 
 **Languages:** Java, Scala, Python, TypeScript  
+**Backend Engineering:** API Design & Development, Microservices, Asynchronous Services, Spring Framework, Spring Boot  
+**APIs & Protocols:** REST, gRPC, HTTP/HTTPS, JSON, Protobuf  
 **Infrastructure & Cloud:** Kubernetes, Docker, Linux, Shell Scripting, AWS, Google Cloud Platform  
 **Data Platforms:** Hadoop/HDFS, Apache Spark, Apache Airflow, Apache Kafka, Apache Gobblin  
 **Storage:** MySQL, DynamoDB, Apache Cassandra, MongoDB, Redis  
-**APIs & Protocols:** REST, gRPC, HTTP/HTTPS, JSON, Protobuf  
 **Domains:** Distributed Systems, Large-Scale Systems, Microservices, Big Data, AI/ML, Cloud Infrastructure  
 **Practices:** CI/CD, Platform Engineering, Static Code Analysis, Network Architecture, Agile/Scrum  
 **AI Tooling:** Claude Code, LLM, MCP  
